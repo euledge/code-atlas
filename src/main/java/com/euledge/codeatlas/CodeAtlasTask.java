@@ -110,12 +110,18 @@ public abstract class CodeAtlasTask extends DefaultTask {
         // Prepare classpath for analysis
         Set<File> classpath = new HashSet<>();
         // Add compiled classes
-        File classesDir = new File(getProject().getLayout().getBuildDirectory().get().getAsFile(), "classes/java/main");
-        if (classesDir.exists()) {
-            classpath.add(classesDir);
-            getLogger().lifecycle("Found classes directory: " + classesDir.getAbsolutePath());
-        } else {
-            getLogger().warn("Warning: No compiled classes found at " + classesDir.getAbsolutePath());
+        File javaClassesDir = new File(getProject().getLayout().getBuildDirectory().get().getAsFile(), "classes/java/main");
+        File kotlinClassesDir = new File(getProject().getLayout().getBuildDirectory().get().getAsFile(), "classes/kotlin/main");
+        if (javaClassesDir.exists()) {
+            classpath.add(javaClassesDir);
+            getLogger().lifecycle("Found java classes directory: " + javaClassesDir.getAbsolutePath());
+        }
+        if (kotlinClassesDir.exists()) {
+            classpath.add(kotlinClassesDir);
+            getLogger().lifecycle("Found kotlin classes directory: " + kotlinClassesDir.getAbsolutePath());
+        }
+        if (classpath.isEmpty()) {
+            getLogger().warn("Warning: No compiled classes found at " + javaClassesDir.getAbsolutePath() + " or " + kotlinClassesDir.getAbsolutePath());
             return;
         }
 
