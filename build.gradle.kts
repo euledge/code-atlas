@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "io.github.euledge"
-version = "1.2.1"
+version = "1.2.0"
 
 repositories {
     mavenCentral()
