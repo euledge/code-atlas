@@ -6,7 +6,7 @@ README [英語版](README.md) [日本語版](README_JA.md) | [リリースノー
  
 ## 概要
 
-**Code Atlas** Gradle プラグインは、プロジェクトのコンパイル済み Java クラスを解析し、次の 2 つの形式でクラス図を生成します。
+**Code Atlas** Gradle プラグインは、プロジェクトのコンパイル済み Java および Kotlin クラスを解析し、次の 2 つの形式でクラス図を生成します。
 - **PlantUML**（`.puml`）
 - **Mermaid**（`.mmd`）
 
@@ -46,7 +46,7 @@ README [英語版](README.md) [日本語版](README_JA.md) | [リリースノー
 2. **プラグインを適用**（`build.gradle.kts` または `build.gradle`）:
    ```kotlin
    plugins {
-       id("io.github.euledge.code-atlas") version "1.2.0"
+       id("io.github.euledge.code-atlas") version "1.2.1"
    }
    ```
 3. **拡張設定**（任意）:

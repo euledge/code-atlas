@@ -1,5 +1,27 @@
 # Release Notes
 
+## Version 1.2.1
+
+**Release Date**: 2026/12/02
+
+**GitHub**: [Pull Request #10](https://github.com/euledge/code-atlas/pull/10)
+
+### ✨ New Features
+
+#### Kotlin Compiled Classes Support
+
+Added support for Kotlin compiled classes directory (`classes/kotlin/main`) alongside the existing Java classes directory (`classes/java/main`), enabling diagram generation for Kotlin-only and mixed Java/Kotlin projects.
+
+### 🔧 Changes
+
+- Updated `CodeAtlasTask` to resolve both `classes/java/main` and `classes/kotlin/main` build output directories independently, logging a warning only when neither exists.
+
+### 🙌 Contributors
+
+- [@YokiToki](https://github.com/YokiToki)
+
+---
+
 ## Version 1.2.0
 
 **Release Date**: 2026/02/14

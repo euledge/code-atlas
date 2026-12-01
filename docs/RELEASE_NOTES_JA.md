@@ -1,5 +1,27 @@
 # リリースノート
 
+## バージョン 1.2.1
+
+**リリース日**: 2026/12/02
+
+**GitHub**: [Pull Request #10](https://github.com/euledge/code-atlas/pull/10)
+
+### ✨ 新機能
+
+#### Kotlin コンパイル済みクラスのサポート
+
+既存の Java クラス出力ディレクトリ（`classes/java/main`）に加えて Kotlin のコンパイル済みクラス出力ディレクトリ（`classes/kotlin/main`）に対応しました。これにより、Kotlin 単体プロジェクトや Java/Kotlin 混在プロジェクトでもクラス図を生成できるようになりました。
+
+### 🔧 変更内容
+
+- `CodeAtlasTask` において `classes/java/main` と `classes/kotlin/main` をそれぞれ独立して検出し、両方とも存在しない場合のみ警告を出力するよう変更しました。
+
+### 🙌 コントリビュータ
+
+- [@YokiToki](https://github.com/YokiToki)
+
+---
+
 ## バージョン 1.2.0
 
 **リリース日**: 2026/02/14

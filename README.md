@@ -6,7 +6,7 @@ README [English](README.md) [Japanese](README_JA.md) | [Release Notes](docs/RELE
  
 ## Overview
 
-The **Code Atlas** Gradle plugin analyzes compiled Java classes of a project and generates class diagrams in two formats:
+The **Code Atlas** Gradle plugin analyzes compiled Java and Kotlin classes of a project and generates class diagrams in two formats:
 - **PlantUML** (`.puml`)
 - **Mermaid** (`.mmd`)
 
@@ -46,7 +46,7 @@ It is useful for visualising architecture, dependencies, inheritance and interfa
 2. **Apply the plugin** in your `build.gradle.kts` (or `build.gradle`):
    ```kotlin
    plugins {
-       id("io.github.euledge.code-atlas") version "1.2.0"
+       id("io.github.euledge.code-atlas") version "1.2.1"
    }
    ```
 3. **Configure the extension** (optional):
